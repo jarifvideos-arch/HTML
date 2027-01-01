@@ -19,7 +19,7 @@ def save_file():
     if not filepath:
         return
     with open(filepath,"w")as output_file:
-        txt=txt_edit.get(1.0,END)
+        text=txt_edit.get(1.0,END)
         output_file.write(text)
     window.title(f"Text Editor-{filepath}")
 txt_edit=Text(window)
